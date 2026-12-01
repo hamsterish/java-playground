@@ -1,0 +1,18 @@
+# Coaching stays on this laptop: the coach, its notes, and the repo's Claude instructions.
+CLAUDE.md
+AGENTS.md
+.claude/
+coaching/
+.beads/
+
+# Build output
+.gradle/
+build/
+out/
+.kotlin/
+
+# Editors and OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
